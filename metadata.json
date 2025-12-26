@@ -1,0 +1,7 @@
+{
+  "name": "Chaveiro F&E 24h - São Paulo",
+  "description": "Site profissional e de alta conversão para o Chaveiro F&E em São Paulo. Focado em atendimento rápido 24 horas, residencial e automotivo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
